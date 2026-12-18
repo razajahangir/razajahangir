@@ -88,7 +88,6 @@ WordPress plugin for building and deploying multiple custom GPTs from wp-admin, 
 ### In progress
 
 - **Intelara** — bring-your-own-key LLM app with a custom RAG pipeline built without frameworks · `Next.js` `Supabase` `pgvector`
-- **AgenticLearn** — helps developers close specific knowledge gaps instead of taking full courses · `FastAPI` `LangGraph` `LlamaIndex` `pgvector`
 
 ---
 
