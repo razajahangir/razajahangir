@@ -2,6 +2,8 @@
 
 **AI Systems Engineer** · agents, RAG, and self-hosted AI infrastructure for production use.
 
+I'm a freelance AI engineer. I build [AI agents](https://razajahangir.dev/services/ai-agent-development/), [RAG systems](https://razajahangir.dev/services/rag-consulting/) and [private AI assistants](https://razajahangir.dev/services/private-llm-deployment/).
+
 **Build → Evaluate → Deploy → Monitor**
 
 I work across the full lifecycle. That means designing the agent or retrieval pipeline, testing it against real data before release, running it as a reliable service, and tracking quality, cost, and latency once it's live.
