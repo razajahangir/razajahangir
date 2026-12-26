@@ -8,6 +8,8 @@ I'm a freelance AI engineer. I build [AI agents](https://razajahangir.dev/servic
 
 Before AI, I spent 13+ years as a backend engineer building PHP applications, WordPress plugins, CodeIgniter apps, APIs, and databases, plus web scraping in Python. That background shapes how I build AI systems: clean data pipelines, stable integrations, and code that is easy to maintain after launch.
 
+**Need this built or reviewed?** [Book a technical consultation](https://calendly.com/raza-jahangir/technical-consultation)
+
 ---
 
 ### Focus
@@ -65,8 +67,10 @@ Runs on anything from a CPU-only laptop to large GPU servers.
 A self-hosted retrieval service. Send it documents, ask a question, get back the best passages for whichever model you use.
 
 - Searches by meaning (BGE-M3 vectors) and by keyword (Postgres full-text), then merges both rankings
-- Runs on a CPU, with an optional reranker
-- One install serves several projects, each with its own API keys
+- Built-in localhost dashboard: search lab, settings lab, and benchmarks
+- Four switchable chunking strategies, compared on llm-evals
+- Retrieval ok 85.3% at top_k 5 and 92.4% at top_k 10 on 224 graded questions (retrieval only, not answer accuracy)
+- Runs on a CPU with an optional reranker; one install serves several projects, each with its own API keys
 - [How it works, and what it does not do](https://razajahangir.dev/work/ragferret/)
 
 #### [dialocal](https://github.com/razajahangir/dialocal) · open source
@@ -86,9 +90,6 @@ Dial an extension and a voice answers from your own documents. No cloud AI API, 
 #### [orders-mcp](https://github.com/razajahangir/orders-mcp) · open source
 A sample MCP server that lets Claude act as a support assistant. It looks up orders, searches the policies and prepares refunds. A person approves each one.
 
-#### [devnull-tui](https://github.com/razajahangir/devnull-tui) · open source
-An unofficial terminal client for the developer network [/dev/null](https://dev-null.sh), written in Go. Feeds, threads, profiles and posting, without leaving the terminal.
-
 #### [ARWP Agents](https://wordpress.org/plugins/arwp-agents/) · open source
 WordPress plugin that puts an AI chat on any page with a shortcode, using your own OpenRouter key. Conversations are stored in your own database.
 
@@ -102,6 +103,8 @@ WordPress plugin that generates scheduled blog drafts in a site's brand voice.
 
 #### [Atlas Planner](https://www.upwork.com/freelancers/developerraza?p=2113898981690503168) · client work
 AI goal-planning platform for a coaching membership community (WordPress + BuddyBoss). Members take a life & business assessment, get AI-recommended focus areas and goals, and turn them into scheduled actions. MVP built in 8 weeks, then developed in weekly releases for seven more months.
+
+<details><summary>Details</summary>
 
 **AI layer**
 - OpenAI ranks focus areas from assessment scores and proposes SMART goals and actions, retrieved from the client's goal and action library
@@ -119,10 +122,14 @@ AI goal-planning platform for a coaching membership community (WordPress + Buddy
 - Integrations: BuddyBoss notifications, ActiveCampaign email/SMS and CRM sync, GamiPress points and streaks
 - Exports to PDF, iCal, and CSV
 
+</details>
+
 [Read the Atlas Planner case study](https://razajahangir.dev/work/atlas-planner/)
 
 #### [Custom GPT Manager](https://www.upwork.com/freelancers/developerraza?p=2113899795565277184) · client work
 WordPress plugin for building and deploying multiple custom GPTs from wp-admin, each with its own knowledge base, access rules, and ChatGPT-style chat UI. Built end to end, then extended over six months.
+
+<details><summary>Details</summary>
 
 **AI layer**
 - Per-GPT configuration: system prompt, model, temperature, token limit, and output format (text or JSON)
@@ -139,8 +146,11 @@ WordPress plugin for building and deploying multiple custom GPTs from wp-admin, 
 - Data retention windows and deletion of a user's conversations
 - Config import/export; multiple GPTs per page with isolated state, embedded via shortcode
 
+</details>
+
 [Read the Custom GPT Manager case study](https://razajahangir.dev/work/custom-gpt-manager/)
 
+<!-- verify on Upwork: all four contracts are 5 stars -->
 <sub>Client code is private. Both projects were delivered across four contracts, all rated 5★ on [Upwork](https://www.upwork.com/freelancers/developerraza).</sub>
 
 ---
@@ -161,4 +171,4 @@ WordPress plugin for building and deploying multiple custom GPTs from wp-admin, 
 
 ### Contact
 
-[razajahangir.dev](https://razajahangir.dev/) · [LinkedIn](https://www.linkedin.com/in/raza-jahangir) · [Upwork](https://www.upwork.com/freelancers/developerraza)
+[Book a call](https://calendly.com/raza-jahangir/technical-consultation) · [razajahangir.dev](https://razajahangir.dev/) · [LinkedIn](https://www.linkedin.com/in/raza-jahangir) · [Upwork](https://www.upwork.com/freelancers/developerraza)
