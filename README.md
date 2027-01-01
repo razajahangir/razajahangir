@@ -14,14 +14,14 @@ I have been a backend engineer since 2012, and before AI I built PHP application
 
 ### Focus
 
-- **Agents** — multi-step workflows with tool calling, state, memory, and human-in-the-loop steps (LangGraph)
+- **Agents** — multi-step workflows with tool calling, state, memory, and human-in-the-loop steps (MCP)
 - **RAG** — ingestion, chunking, hybrid search, re-ranking, cited answers (pgvector)
 - **Evaluation** — test sets and regression checks before release (LangSmith)
 - **Deployment** — FastAPI services, self-hosted models, tracing, cost and latency tracking
 
 ### Stack
 
-**AI / Python:** `Python` `LangGraph` `LangChain` `LangSmith` `FastAPI` `LiteLLM` `Ollama`<br>
+**AI / Python:** `Python` `LangChain` `LangSmith` `FastAPI` `LiteLLM` `Ollama`<br>
 **Data:** `PostgreSQL + pgvector` `Supabase` `MySQL`<br>
 **Web & infra:** `Node.js` `Next.js` `PHP` `WordPress` `Docker` `Cloudflare Tunnel`
 
