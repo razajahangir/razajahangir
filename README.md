@@ -6,7 +6,7 @@
 
 I'm a freelance AI engineer. I build [AI agents](https://razajahangir.dev/services/ai-agent-development/), [RAG systems](https://razajahangir.dev/services/rag-consulting/), and [private AI assistants](https://razajahangir.dev/services/private-llm-deployment/), and I work across the full lifecycle. That means designing the agent or retrieval pipeline, testing it against real data before release, running it as a reliable service, and tracking quality, cost, and latency once it's live.
 
-Before AI, I spent 13+ years as a backend engineer building PHP applications, WordPress plugins, CodeIgniter apps, APIs, and databases, plus web scraping in Python. That background shapes how I build AI systems: clean data pipelines, stable integrations, and code that is easy to maintain after launch.
+I have been a backend engineer since 2012, and before AI I built PHP applications, WordPress plugins, CodeIgniter apps, APIs, and databases, plus web scraping in Python. That background shapes how I build AI systems: clean data pipelines, stable integrations, and code that is easy to maintain after launch.
 
 **Need this built or reviewed?** [Book a technical consultation](https://calendly.com/raza-jahangir/technical-consultation)
 
@@ -15,13 +15,13 @@ Before AI, I spent 13+ years as a backend engineer building PHP applications, Wo
 ### Focus
 
 - **Agents** — multi-step workflows with tool calling, state, memory, and human-in-the-loop steps (LangGraph)
-- **RAG** — ingestion, chunking, hybrid search, re-ranking, cited answers (LlamaIndex, pgvector)
+- **RAG** — ingestion, chunking, hybrid search, re-ranking, cited answers (pgvector)
 - **Evaluation** — test sets and regression checks before release (LangSmith)
 - **Deployment** — FastAPI services, self-hosted models, tracing, cost and latency tracking
 
 ### Stack
 
-**AI / Python:** `Python` `LangGraph` `LangChain` `LlamaIndex` `LangSmith` `FastAPI` `LiteLLM` `Ollama`<br>
+**AI / Python:** `Python` `LangGraph` `LangChain` `LangSmith` `FastAPI` `LiteLLM` `Ollama`<br>
 **Data:** `PostgreSQL + pgvector` `Supabase` `MySQL`<br>
 **Web & infra:** `Node.js` `Next.js` `PHP` `WordPress` `Docker` `Cloudflare Tunnel`
 
@@ -107,7 +107,7 @@ AI goal-planning platform for a coaching membership community (WordPress + Buddy
 <details><summary>Details</summary>
 
 **AI layer**
-- OpenAI ranks focus areas from assessment scores and proposes SMART goals and actions, retrieved from the client's goal and action library
+- A model called through OpenRouter ranks focus areas from assessment scores and proposes SMART goals and actions, retrieved from the client's goal and action library
 - Weekly check-in analysis that generates short nudges and reschedule suggestions
 - Every response follows a JSON schema, is validated in PHP before saving, and is retried if invalid; tool calling for goal selection
 - All calls go through a server-side proxy; prompts and schemas are versioned in the repo with unit tests
